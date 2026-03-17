@@ -1,0 +1,15 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" fill="#0a0a0a"></rect>
+
+  <path d="M120 330 C200 250, 400 250, 480 330" stroke="#d4af37" stroke-width="3" fill="none"></path>
+
+  <text x="300" y="300" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="80" fill="#ffffff" letter-spacing="6" font-weight="600">
+        W.M
+  </text>
+
+  <line x1="200" y1="330" x2="400" y2="330" stroke="#d4af37" stroke-width="2"></line>
+
+  <text x="300" y="390" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="28" fill="#d4af37" letter-spacing="6">
+        VEÍCULOS
+  </text>
+</svg>
